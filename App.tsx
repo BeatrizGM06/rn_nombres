@@ -1,6 +1,6 @@
 import { Alert, FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-native'
 import React, { useState } from 'react'
-import { consultarProbabilidades } from './helpers/Funciones'
+import { consultarProbabilidades } from './helpers/ConsultaApi'
 import ItemPaisProbabilidad from './components/ItemPaisProbabilidad'
 import { Probabilidad } from './model/Tipos'
 
